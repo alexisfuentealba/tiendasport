@@ -1,0 +1,143 @@
+/* Reset y estilos base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Colores azul Francia */
+  --azul-francia-oscuro: #002654;
+  --azul-francia-medio: #0055A4;
+  --azul-francia-claro: #0072CE;
+  --rojo-francia: #ED2939;
+  --blanco: #FFFFFF;
+  --dorado: #FFD700;
+  
+  /* Colores adicionales */
+  --gris-claro: #f8f9fa;
+  --gris-medio: #e0e0e0;
+  --gris-oscuro: #666;
+  --texto-oscuro: #333;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--gris-claro);
+  color: var(--texto-oscuro);
+  line-height: 1.6;
+  letter-spacing: -0.01em;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Estilos globales para enlaces */
+a {
+  color: var(--azul-francia-medio);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--azul-francia-oscuro);
+}
+
+/* Estilos para botones de Bootstrap personalizados */
+.btn-primary {
+  background: linear-gradient(135deg, var(--azul-francia-oscuro) 0%, var(--azul-francia-medio) 100%);
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--azul-francia-medio) 0%, var(--azul-francia-oscuro) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 38, 84, 0.3);
+}
+
+.btn-outline-primary {
+  border-color: var(--azul-francia-oscuro);
+  color: var(--azul-francia-oscuro);
+}
+
+.btn-outline-primary:hover {
+  background: var(--azul-francia-oscuro);
+  border-color: var(--azul-francia-oscuro);
+  color: white;
+}
+
+/* Estilos para cards */
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 16px rgba(0, 38, 84, 0.2);
+}
+
+/* Estilos para formularios */
+.form-control:focus {
+  border-color: var(--azul-francia-oscuro);
+  box-shadow: 0 0 0 0.2rem rgba(0, 38, 84, 0.25);
+}
+
+/* Scrollbar personalizado */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--gris-claro);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--azul-francia-medio);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--azul-francia-oscuro);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Utilidades */
+.text-primary {
+  color: var(--azul-francia-oscuro) !important;
+}
+
+.bg-primary {
+  background-color: var(--azul-francia-oscuro) !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+}
